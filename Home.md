@@ -43,14 +43,8 @@ function f(rootfile)
                 # missing reference
                 println("  Missing reference for `$(StaticLint.CSTParser.valof(x))` at ", offset)
             end
-
         end
     end
 end
-
-
-
-
-
 
 ```
